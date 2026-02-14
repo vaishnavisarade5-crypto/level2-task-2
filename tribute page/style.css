@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #e5e7eb;
+    line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+    height: 60vh;
+    background: linear-gradient(to bottom, #020617, #0f172a);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    margin-top: 10px;
+    opacity: 0.7;
+}
+
+/* QUOTE */
+.quote {
+    padding: 50px 15%;
+    background: #020617;
+    text-align: center;
+    font-style: italic;
+}
+
+/* INTRO */
+.intro {
+    display: flex;
+    gap: 30px;
+    padding: 60px 10%;
+    align-items: center;
+    background: #f8fafc;
+    color: #020617;
+}
+
+.intro img {
+    width: 220px;
+    border-radius: 10px;
+}
+
+.intro-text h2 {
+    margin-bottom: 10px;
+}
+
+/* TIMELINE */
+.timeline {
+    padding: 60px 15%;
+}
+
+.timeline h2 {
+    margin-bottom: 20px;
+}
+
+.timeline ul {
+    list-style: none;
+}
+
+.timeline li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+    border-left: 3px solid #38bdf8;
+}
+
+/* ADMIRE */
+.admire {
+    padding: 60px 15%;
+    background: #020617;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    padding: 20px;
+    text-align: center;
+    background: #020617;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
